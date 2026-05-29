@@ -1,0 +1,19 @@
+﻿---
+id: AIL://canon.rr-me-aepe.changelog.v1
+intent: DECLARE_CHANGELOG
+status: ACTIVE
+authority: CTO
+locale: vi-85
+---
+
+# Changelogs - rr-me-aepe
+
+~~~yaml
+changelog:
+  - date: "2026-03-31"
+    version: "v1.0-triad-forge"
+    changes:
+      - "khoi tao/hoan thien bo khung engine theo quy chuan moi"
+      - "dong bo CAEM position + CESI contracts"
+      - "bo sung canon docs cho Cogen/Co-Execute"
+~~~

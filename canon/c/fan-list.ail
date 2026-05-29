@@ -1,0 +1,22 @@
+﻿---
+id: AIL://canon.rr-me-aepe.fan-list.v1
+intent: DECLARE_FEATURE_ARTIFACTS
+status: ACTIVE
+authority: CTO
+locale: vi-85
+---
+
+# FAN List - rr-me-aepe
+
+~~~yaml
+feature_artifact_names:
+  engine: "rr-me-aepe"
+  items:
+      - rr-me-aepe:energy-balance
+      - rr-me-aepe:energy-reserve
+      - rr-me-aepe:energy-transfer
+      - rr-me-aepe:energy-topup
+
+convention:
+  format: "[me-name]:[feature-slug]"
+~~~

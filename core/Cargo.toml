@@ -1,0 +1,20 @@
+[package]
+name    = "rr-me-aepe-core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "AEPE core contract types - Royal Reality layer"
+
+[lib]
+name = "rr_me_aepe_core"
+crate-type = ["rlib"]
+
+[features]
+default = []
+std     = []
+
+[dependencies]
+rr-me-aepe-abi = { path = "../abi" }
+serde = { version = "1.0", default-features = false, features = ["derive"] }
+
+[workspace]

@@ -1,0 +1,26 @@
+﻿---
+id: AIL://canon.rr-me-aepe.specs.v1
+intent: DECLARE_CESI_SPEC
+status: ACTIVE
+authority: CTO
+locale: vi-85
+---
+
+# CESI Specs - rr-me-aepe
+
+~~~yaml
+spec:
+  engine: "rr-me-aepe"
+  cesi:
+    standard: "CESI v1.2"
+    ipo_entry: "core/src/ipo.rs"
+    orch_entry: "core/src/orch.rs"
+    io_boundary: [rac, peg, sio]
+
+  runtime_requirements:
+    energy_e: "8..128e"
+    memory:
+      core: "no_std/no_alloc cho rr"
+      surface: "bounded alloc cho hace"
+    time_budget_ms: "5..120ms"
+~~~

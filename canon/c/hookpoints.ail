@@ -1,0 +1,30 @@
+﻿---
+id: AIL://canon.rr-me-aepe.hookpoints.v1
+intent: DECLARE_HOOKPOINTS
+status: ACTIVE
+authority: CTO
+locale: vi-85
+---
+
+# Hookpoints - rr-me-aepe
+
+~~~yaml
+hookpoints:
+  engine: "rr-me-aepe"
+  list:
+      - id: aepe.pre_balance
+        type: extension
+        status: active
+      - id: aepe.pre_reserve
+        type: extension
+        status: active
+      - id: aepe.pre_transfer
+        type: extension
+        status: active
+      - id: aepe.post_mutation
+        type: extension
+        status: active
+      - id: aepe.rac_ingress
+        type: extension
+        status: active
+~~~

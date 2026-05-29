@@ -1,0 +1,28 @@
+﻿---
+id: AIL://engine.rr.me.aepe.abi.v0_1
+intent: DECLARE_ABI_DRAFT
+status: DRAFT
+authority: CTO / CSA
+locale: vi-85
+---
+
+# AEPE ABI Contract (draft)
+
+~~~yaml
+abi:
+  name: rr-me-aepe-abi
+  purpose: authority_energy_accounting
+  requests:
+    - balance
+    - topup
+    - reserve
+    - transfer
+  responses:
+    - balance_response
+    - mutation_response
+  errors:
+    - InvalidRequest
+    - InsufficientEnergy
+    - Overflow
+    - Unauthorized
+~~~

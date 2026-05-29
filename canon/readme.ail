@@ -1,0 +1,31 @@
+﻿---
+id: AIL://canon.rr-me-aepe.readme.v1
+intent: DECLARE_CANON_DOC
+status: ACTIVE
+authority: CTO
+locale: vi-85
+---
+
+# Authority Energy Macro Engine
+
+~~~yaml
+engine:
+  slug: "rr-me-aepe"
+  layer: "rr"
+  role: "fixed_point_energy_runtime"
+
+functions:
+  core:
+      - dem nang luong e fixed-point
+      - reserve/topup/transfer theo authority
+      - ngat thuc thi khi thieu e
+
+caem_position:
+  map: "CAEM (Cosda Allia Execution Map)"
+  layer: "Process"
+  sector: "Energy/Core"
+
+cesi_alignment:
+  ipo_entry: "core/src/ipo.rs"
+  orch_entry: "core/src/orch.rs"
+~~~

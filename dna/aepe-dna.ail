@@ -1,0 +1,22 @@
+﻿---
+id: AIL://engine.rr.me.aepe.dna.v0_1
+intent: DECLARE_DNA_CONTRACT_DRAFT
+status: DRAFT
+authority: CTO / CSA
+locale: vi-85
+---
+
+# AEPE DNA Contract (draft)
+
+~~~yaml
+dna:
+  tier: energy
+  space: ha
+  bindings:
+    record_must_include: [actor_id, amount_e, remaining_e]
+    deterministic_required: true
+    fixed_point_only: true
+  constraints:
+    - no_float
+    - no_negative_energy
+~~~

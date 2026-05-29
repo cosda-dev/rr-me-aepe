@@ -1,0 +1,47 @@
+﻿header:
+  id: "rr.me.aepe.manifest.v0"
+  intent: DECLARE_SCHEMA
+  status: DRAFT
+  locale: vi-85
+  version: "0.1.0"
+
+engine:
+  slug: "rr-me-aepe"
+  domain: "me"
+  partner: "rr"
+  name: "Authority Energy Macro Engine"
+
+modules:
+  abi:
+    path: "ha:/e/rr/me/aepe/abi/*"
+    purpose: "AEPE energy ABI boundary"
+  core:
+    path: "ha:/e/rr/me/aepe/core/*"
+    purpose: "fixed-point energy accounting"
+    contract:
+      ipo: "core/src/ipo.rs"
+      orch: "core/src/orch.rs"
+  io:
+    rac: "ha:/e/rr/me/aepe/io/rac.rs"
+    peg: "ha:/e/rr/me/aepe/io/peg.rs"
+  dna:
+    path: "ha:/e/rr/me/aepe/dna/*"
+
+pipeline:
+  input:
+    - balance_request
+    - topup_request
+    - reserve_request
+    - transfer_request
+  process:
+    - fixed_point_energy_accounting
+    - authority_gate
+  output:
+    - energy_balance
+    - mutation_response
+
+invariants:
+  - no_std
+  - no_alloc
+  - no_float
+  - deterministic_energy_counter
