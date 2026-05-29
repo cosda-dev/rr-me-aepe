@@ -1,0 +1,20 @@
+[package]
+name    = "rr-me-aepe"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "AEPE - Asset Energy Power Engine (Era 5)"
+
+[lib]
+name = "rr_me_aepe"
+crate-type = ["rlib"]
+
+[features]
+default = []
+std     = []
+
+[dependencies]
+serde = { version = "1.0", default-features = false, features = ["derive"] }
+alloc = { version = "1.0", optional = true }
+
+[workspace]

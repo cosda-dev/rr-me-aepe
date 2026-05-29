@@ -15,6 +15,9 @@ use crate::units::{
     satisfies_green_policy, resolve_cost, unpack_package,
 };
 
+#[cfg(not(feature = "std"))]
+use alloc::string::String;
+
 // ─── HP-E1: Source Filter ────────────────────────────────────────────────────
 
 pub struct E1SourceFilter;

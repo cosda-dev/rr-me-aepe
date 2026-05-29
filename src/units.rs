@@ -10,7 +10,10 @@
 //! ref: CAEM://cosda.execution.map.v1.3.rc § IV
 
 use serde::{Deserialize, Serialize};
-use std::fmt;
+use core::fmt;
+
+#[cfg(not(feature = "std"))]
+use alloc::{string::String, string::ToString, vec::Vec, vec};
 
 // ============================================================
 // 7 CORE ENERGY UNITS (LOCKED invariants Era 5)
